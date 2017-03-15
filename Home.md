@@ -4,9 +4,9 @@
 # Java中断机制 interrupt
    http://www.infoq.com/cn/articles/java-interrupt-mechanism
 
-# netty,nio
-    http://www.infoq.com/cn/articles/netty-million-level-push-service-design-points/
-    https://zhuanlan.zhihu.com/p/23488863
+# netty nio
+   http://www.infoq.com/cn/articles/netty-million-level-push-service-design-points/
+   https://zhuanlan.zhihu.com/p/23488863
 
 # java8 timsort
-    http://blog.jobbole.com/99681/
+   http://blog.jobbole.com/99681/
