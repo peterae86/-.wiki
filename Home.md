@@ -13,3 +13,6 @@
 
 # 秒杀系统
    https://www.bittiger.io/blog/post/hZksxCtEgX4FidEss
+
+# innodb 事务分析
+   http://tech.meituan.com/innodb-lock.html
